@@ -1,9 +1,9 @@
 ;;; chuck-mode.el --- Major mode for editing ChucK code
 
-;; Copyright (C) 2016 Vasilij Schneidermann <v.schneidermann@gmail.com>
+;; Copyright (C) 2016 Vasilij Schneidermann <mail@vasilij.de>
 
-;; Author: Vasilij Schneidermann <v.schneidermann@gmail.com>
-;; URL: https://github.com/wasamasa/chuck-mode
+;; Author: Vasilij Schneidermann <mail@vasilij.de>
+;; URL: https://depp.brause.cc/chuck-mode
 ;; Version: 0.0.1
 ;; Keywords: languages
 
@@ -29,8 +29,7 @@
 ;; A major mode for the ChucK audio programming language
 ;; <http://chuck.cs.princeton.edu/>.
 
-;; See the README for more info:
-;; https://github.com/wasamasa/chuck-mode
+;; See the README for more info: https://depp.brause.cc/chuck-mode
 
 ;;; Code:
 
