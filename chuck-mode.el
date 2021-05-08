@@ -109,6 +109,11 @@
           ;; not really constants...
           "samp" "ms" "second" "minute" "hour" "day" "week"))
 
+;; TODO: recognize the @ in "static Env @ ns;"
+;; TODO: stop recognizing @foo (this is not Java)
+;; TODO: in "result @=> results[i];" result and @ are highlighted as
+;; type and name, try recognizing @=> as assignment operator instead
+
 ;;; font-locking voodoo
 
 (defconst chuck-font-lock-keywords-1 (c-lang-const c-matchers-1 chuck))
