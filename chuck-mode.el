@@ -5,6 +5,7 @@
 ;; Author: Vasilij Schneidermann <mail@vasilij.de>
 ;; URL: https://depp.brause.cc/chuck-mode
 ;; Version: 0.0.1
+;; Package-Requires: ((emacs "24.1"))
 ;; Keywords: languages
 
 ;; This file is NOT part of GNU Emacs.
