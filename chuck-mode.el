@@ -122,6 +122,7 @@
 (c-add-style
  "chuck"
  '("bsd" ; aka allman style
+   (c-hanging-braces-alist . (inline-open before after))
    (c-basic-offset . 4)))
 
 ;;; imenu support
