@@ -1,3 +1,5 @@
+# NOTE: This is a mirror of https://depp.brause.cc/chuck-mode/
+
 ## About
 
 A mode for the [ChucK] audio programming language.  This was written
